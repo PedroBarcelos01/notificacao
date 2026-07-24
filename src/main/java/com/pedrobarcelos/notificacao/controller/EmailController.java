@@ -1,7 +1,7 @@
-package com.pedromiguel.notificacao.controller;
+package com.pedrobarcelos.notificacao.controller;
 
-import com.pedromiguel.notificacao.business.EmailService;
-import com.pedromiguel.notificacao.business.dto.TarefasDTO;
+import com.pedrobarcelos.notificacao.business.EmailService;
+import com.pedrobarcelos.notificacao.business.dto.TarefasDTO;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;

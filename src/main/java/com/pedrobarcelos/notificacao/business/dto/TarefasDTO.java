@@ -1,7 +1,7 @@
-package com.pedromiguel.notificacao.business.dto;
+package com.pedrobarcelos.notificacao.business.dto;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
-import com.pedromiguel.notificacao.business.enums.StatusNotificacaoEnum;
+import com.pedrobarcelos.notificacao.business.enums.StatusNotificacaoEnum;
 import lombok.*;
 
 import java.time.LocalDateTime;

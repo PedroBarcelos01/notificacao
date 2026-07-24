@@ -1,4 +1,4 @@
-package com.pedromiguel.notificacao.infrastructure.exceptions;
+package com.pedrobarcelos.notificacao.infrastructure.exceptions;
 
 public class EmailException extends RuntimeException{
     public EmailException(String mensagem) {

@@ -1,7 +1,7 @@
-package com.pedromiguel.notificacao.business;
+package com.pedrobarcelos.notificacao.business;
 
-import com.pedromiguel.notificacao.business.dto.TarefasDTO;
-import com.pedromiguel.notificacao.infrastructure.exceptions.EmailException;
+import com.pedrobarcelos.notificacao.business.dto.TarefasDTO;
+import com.pedrobarcelos.notificacao.infrastructure.exceptions.EmailException;
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.InternetAddress;
 import jakarta.mail.internet.MimeMessage;

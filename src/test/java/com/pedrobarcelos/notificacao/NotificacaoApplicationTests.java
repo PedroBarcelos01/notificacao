@@ -1,4 +1,4 @@
-package com.pedromiguel.notificacao;
+package com.pedrobarcelos.notificacao;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
